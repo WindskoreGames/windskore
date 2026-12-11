@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "versionName": "Launch Edition",
+  "hashURL": "https://raw.githubusercontent.com/Windskore/Island-Of-Vehicles-Data/main/hash.txt",
+  "downloadURL": "https://windskoreai.se/download/iov1remaster",
+  "message": "A New Update Is Available!",
+  "mandatory": false
+}
